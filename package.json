@@ -10,7 +10,7 @@
         "@salesforce/eslint-config-lwc": "^3.0.0",
         "@salesforce/eslint-plugin-aura": "^2.0.0",
         "@salesforce/eslint-plugin-lightning": "^0.1.1",
-        "@salesforce/sfdx-lwc-jest": "^0.14.0",
+        "@salesforce/sfdx-lwc-jest": "^7.1.2",
         "eslint": "^7.29.0",
         "eslint-config-prettier": "^8.3.0",
         "eslint-plugin-import": "^2.25.3",
@@ -18,7 +18,7 @@
         "husky": "^7.0.2",
         "lint-staged": "^12.1.2",
         "prettier": "^2.5.1",
-        "prettier-plugin-apex": "^1.10.0"
+        "prettier-plugin-apex": "^1.13.0"
     },
     "scripts": {
         "lint": "eslint **/{lwc,aura}/**/*.js",
